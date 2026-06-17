@@ -1,0 +1,18 @@
+
+## 🚀 Instrucciones para Ejecutar
+
+1. **Abrir RStudio**
+2. **Crear nuevo proyecto** en `C:\Users\Eric Flores\Downloads\- Universidad\Coursera\Data Science Harvard\MovieLens\`
+3. **Copiar los archivos** en las carpetas correspondientes
+4. **Ejecutar** `src/movielens_script_EricFlores.R`
+5. **Knit** `docs/movielens_report_EricFlores.Rmd` a PDF
+
+## 📦 Archivos a Subir a edX
+
+Después de ejecutar todo, sube estos 3 archivos:
+
+1. ✅ `docs/movielens_report_EricFlores.Rmd`
+2. ✅ `docs/movielens_report_EricFlores.pdf`
+3. ✅ `src/movielens_script_EricFlores.R`
+
+¡Listo para recibir tus resultados!

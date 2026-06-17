@@ -1,0 +1,27 @@
+MovieLens_Project_TuNombre/
+│
+├── 📁 docs/                          # Documentación del proyecto
+│   ├── 📄 movielens_report.Rmd       # Reporte en R Markdown
+│   └── 📄 movielens_report.pdf       # Reporte en PDF (knit desde Rmd)
+│
+├── 📁 src/                           # Código fuente
+│   ├── 📄 movielens_script.R         # Script principal de R
+│   ├── 📄 movielens_analysis.R       # Script de análisis exploratorio
+│   └── 📄 movielens_model.R          # Script del modelo final
+│
+├── 📁 data/                          # Datos (opcional, solo si es necesario)
+│   └── 📄 README.md                  # Descripción de los datos
+│
+├── 📁 images/                        # Imágenes y visualizaciones
+│   ├── 🖼️ distribucion_calificaciones.png
+│   ├── 🖼️ promedio_peliculas.png
+│   ├── 🖼️ regularizacion.png
+│   └── 🖼️ comparacion_modelos.png
+│
+├── 📁 output/                        # Resultados del modelo
+│   ├── 📄 resultados_modelos.csv     # Tabla de resultados
+│   └── 📄 predicciones_finales.csv   # Predicciones del modelo final
+│
+├── 📄 README.md                      # Descripción general del proyecto
+├── 📄 .gitignore                     # Archivos a ignorar en git
+└── 📄 LICENSE                        # Licencia del proyecto

@@ -1,0 +1,40 @@
+---
+title: "MovieLens Project: Sistema de Recomendación de Películas"
+author: "Tu Nombre Completo"
+date: "2026-06-17"
+output: 
+  pdf_document:
+    toc: true
+    toc_depth: 3
+    number_sections: true
+    fig_caption: true
+---
+
+# Introducción
+## Descripción del Dataset
+## Objetivos del Proyecto
+## Estructura del Reporte
+
+# Análisis Exploratorio de Datos
+## Preparación de Datos
+## Estadísticas Descriptivas
+## Visualizaciones
+
+# Metodología
+## Modelo Base
+## Efectos de Película y Usuario
+## Regularización
+## Selección de Hiperparámetros
+
+# Resultados
+## Comparación de Modelos
+## Modelo Final
+## Evaluación del Rendimiento
+
+# Conclusiones
+## Resumen de Hallazgos
+## Limitaciones
+## Trabajo Futuro
+
+# Referencias
+# Apéndice (Código)

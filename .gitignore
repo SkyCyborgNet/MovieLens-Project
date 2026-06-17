@@ -1,0 +1,27 @@
+﻿# Datos
+ml-10M100K/
+ml-10M100K.zip
+data/
+
+# Archivos de R
+.Rproj.user/
+.Rhistory
+.RData
+.Rapp.history
+*.Rproj
+
+# Archivos temporales
+*.tmp
+*.log
+*.aux
+*.out
+
+# Archivos de sistema
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Archivos grandes
+*.zip
+*.rar
+*.7z
